@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<!-- saved from url=(0097)file:///C:/Users/mario/Downloads/NYC%20Office%20Acquisition%20%C2%B7%20Workflow%2020260228.2.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYC Office Acquisition · Workflow</title>
+<link href="file:///C:/Users/mario/Downloads/NYC%20Office%20Acquisition%20%C2%B7%20Workflow%2020260228.2_files/css2" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #f5f6f8; --surface: #ffffff; --border: #e2e5ec; --border2: #c8cdd8;
+    --ink: #111827; --ink2: #374151; --dim: #6b7280; --faint: #9ca3af;
+    --p1: #0284c7;
+    --p3a: #059669; --p3b: #d97706; --p3c: #dc2626; --p3d: #2563eb;
+    --p4: #7c3aed; --p5: #ea580c; --gate: #dc2626; --loi: #b45309;
+  }
+  html, body { width:100%; min-height:100vh; background:var(--bg); color:var(--ink); font-family:'DM Sans',sans-serif; }
+  header {
+    background:var(--surface); border-bottom:2px solid var(--border);
+    padding:32px 52px 26px;
+    display:flex; align-items:flex-end; justify-content:space-between; gap:20px; flex-wrap:wrap;
+  }
+  .eyebrow { font-family:'DM Mono',monospace; font-size:9px; letter-spacing:0.22em; text-transform:uppercase; color:var(--p1); margin-bottom:8px; }
+  h1 { font-family:'Syne',sans-serif; font-size:clamp(20px,2.8vw,32px); font-weight:800; letter-spacing:-0.025em; color:var(--ink); line-height:1.1; }
+  h1 em { color:var(--p1); font-style:normal; }
+  .sub { margin-top:6px; font-family:'DM Mono',monospace; font-size:9.5px; color:var(--dim); letter-spacing:0.05em; }
+  .badges { display:flex; gap:10px; flex-wrap:wrap; }
+  .badge { padding:9px 16px; border:1.5px solid var(--border2); border-radius:8px; background:var(--bg); text-align:center; }
+  .bv { font-family:'Syne',sans-serif; font-size:17px; font-weight:700; color:var(--loi); display:block; line-height:1.2; }
+  .bl { font-family:'DM Mono',monospace; font-size:8px; letter-spacing:0.14em; text-transform:uppercase; color:var(--faint); display:block; }
+  .overview-wrap { background:var(--surface); border-bottom:1px solid var(--border); padding:24px 52px 28px; }
+  .section-eyebrow { font-family:'DM Mono',monospace; font-size:9px; letter-spacing:0.2em; text-transform:uppercase; color:var(--faint); margin-bottom:16px; }
+  .overview-scroll { width:100%; overflow-x:auto; }
+  .overview-svg { display:block; min-width:760px; width:100%; height:auto; }
+  .diagram-wrap { padding:32px 52px 60px; overflow-x:auto; }
+  .flow-svg { display:block; width:100%; min-width:1100px; height:auto; }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div>
+    <div class="eyebrow">NYC Office Acquisition · Pro Forma Workflow</div>
+    <h1>Integrated Underwriting<br><em>to LOI Price</em></h1>
+    <div class="sub">Pre-supplied: market comps · legal · insurance · tax assumptions · IRR-constrained DCF · 10-year hold</div>
+  </div>
+  <div class="badges">
+    <div class="badge"><span class="bv">10Y</span><span class="bl">Hold</span></div>
+    <div class="badge"><span class="bv">1W</span><span class="bl">Sprint</span></div>
+    <div class="badge"><span class="bv">4</span><span class="bl">Phases</span></div>
+    <div class="badge"><span class="bv">1</span><span class="bl">Gate</span></div>
+    <div class="badge"><span class="bv">LOI</span><span class="bl">Output</span></div>
+  </div>
+</header>
+
+<!-- OVERVIEW -->
+<div class="overview-wrap">
+  <div class="section-eyebrow">Process Overview · 1-Week Sprint</div>
+  <div class="overview-scroll">
+  <svg class="overview-svg" viewBox="0 0 1000 195" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <marker id="oa" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L0,7 L7,3.5z" fill="#9ca3af"></path></marker>
+      <marker id="ogo" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L0,7 L7,3.5z" fill="#059669"></path></marker>
+      <marker id="okill" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L0,7 L7,3.5z" fill="#dc2626"></path></marker>
+    </defs>
+
+    <!-- Phase 01 combined x=8 w=348 y=8 h=120 -->
+    <rect x="8" y="8" width="348" height="120" rx="7" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.5"></rect>
+    <rect x="7" y="9" width="4" height="119" rx="2" fill="#0284c7"></rect>
+    <text x="20" y="26" font-size="7.5" fill="#0284c7" letter-spacing="1.5" font-family="&#39;DM Mono&#39;,monospace">PHASE 01 · THESIS + DILIGENCE INTAKE</text>
+    <text x="20" y="43" font-size="11" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">Thesis · Hurdle Matrix</text>
+    <text x="20" y="57" font-size="8.5" fill="#6b7280" font-family="&#39;DM Sans&#39;,sans-serif">Return thresholds · debt placeholder · feasibility check</text>
+    <line x1="20" y1="66" x2="350" y2="66" stroke="#bae6fd" stroke-width="0.8"></line>
+    <text x="20" y="80" font-size="7.5" fill="#374151" font-family="&#39;DM Mono&#39;,monospace">Diligence Intake (concurrent):</text>
+    <rect x="20" y="85" width="154" height="14" rx="3" fill="#ecfdf5" stroke="#059669" stroke-width="0.7"></rect>
+    <text x="27" y="95" font-size="7" fill="#059669" font-family="&#39;DM Mono&#39;,monospace">A · Financial &amp; Leasing</text>
+    <rect x="180" y="85" width="164" height="14" rx="3" fill="#fffbeb" stroke="#d97706" stroke-width="0.7"></rect>
+    <text x="187" y="95" font-size="7" fill="#d97706" font-family="&#39;DM Mono&#39;,monospace">B · Market Comps (pre-supplied)</text>
+    <rect x="20" y="103" width="154" height="14" rx="3" fill="#fef2f2" stroke="#dc2626" stroke-width="0.7"></rect>
+    <text x="27" y="113" font-size="7" fill="#dc2626" font-family="&#39;DM Mono&#39;,monospace">C · Legal &amp; Physical (pre-supplied)</text>
+    <rect x="180" y="103" width="164" height="14" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="0.7"></rect>
+    <text x="187" y="113" font-size="7" fill="#2563eb" font-family="&#39;DM Mono&#39;,monospace">D · Tax &amp; Insurance (pre-supplied)</text>
+    <text x="178" y="138" text-anchor="middle" font-size="7.5" fill="#0284c7" font-family="&#39;DM Mono&#39;,monospace">Mon – Tue</text>
+
+    <line x1="356" y1="68" x2="376" y2="68" stroke="#c8cdd8" stroke-width="1.4" marker-end="url(#oa)"></line>
+
+    <!-- Phase 02 Pro Forma x=378 w=136 y=20 h=96 -->
+    <rect x="378" y="20" width="136" height="96" rx="7" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.5"></rect>
+    <rect x="377" y="21" width="4" height="95" rx="2" fill="#7c3aed"></rect>
+    <text x="390" y="38" font-size="7.5" fill="#7c3aed" letter-spacing="1.5" font-family="&#39;DM Mono&#39;,monospace">PHASE 02</text>
+    <text x="390" y="55" font-size="12" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">Pro Forma</text>
+    <text x="390" y="70" font-size="12" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">Build</text>
+    <text x="390" y="86" font-size="8.5" fill="#6b7280" font-family="&#39;DM Sans&#39;,sans-serif">10-yr levered CF</text>
+    <text x="390" y="104" font-size="7.5" fill="#7c3aed" font-family="&#39;DM Mono&#39;,monospace">Wed – Thu</text>
+
+    <line x1="514" y1="68" x2="534" y2="68" stroke="#c8cdd8" stroke-width="1.4" marker-end="url(#oa)"></line>
+
+    <!-- Phase 03 Valuation x=536 w=136 y=20 h=96 -->
+    <rect x="536" y="20" width="136" height="96" rx="7" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"></rect>
+    <rect x="535" y="21" width="4" height="95" rx="2" fill="#ea580c"></rect>
+    <text x="548" y="38" font-size="7.5" fill="#ea580c" letter-spacing="1.5" font-family="&#39;DM Mono&#39;,monospace">PHASE 03</text>
+    <text x="548" y="55" font-size="12" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">Valuation</text>
+    <text x="548" y="70" font-size="12" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">&amp; Risk</text>
+    <text x="548" y="86" font-size="8.5" fill="#6b7280" font-family="&#39;DM Sans&#39;,sans-serif">DCF · sensitivity</text>
+    <text x="548" y="104" font-size="7.5" fill="#ea580c" font-family="&#39;DM Mono&#39;,monospace">Thu – Fri AM</text>
+
+    <line x1="672" y1="68" x2="692" y2="68" stroke="#dc2626" stroke-width="1.4" marker-end="url(#okill)"></line>
+
+    <!-- Gate diamond -->
+    <polygon points="732,47 772,68 732,89 692,68" fill="#fef2f2" stroke="#dc2626" stroke-width="1.4"></polygon>
+    <text x="732" y="64" text-anchor="middle" font-size="7.5" fill="#dc2626" letter-spacing="1" font-family="&#39;DM Mono&#39;,monospace">GATE</text>
+    <text x="732" y="74" text-anchor="middle" font-size="8.5" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">Downside?</text>
+    <path d="M732,47 L732,14 L604,14" stroke="#dc2626" stroke-width="1" stroke-dasharray="3,3" fill="none" marker-end="url(#okill)"></path>
+    <text x="668" y="10" text-anchor="middle" font-size="7" fill="#dc2626" font-family="&#39;DM Mono&#39;,monospace">✕ Reprice / kill</text>
+    <line x1="772" y1="68" x2="792" y2="68" stroke="#059669" stroke-width="1.4" marker-end="url(#ogo)"></line>
+    <text x="782" y="60" text-anchor="middle" font-size="7" fill="#059669" font-family="&#39;DM Mono&#39;,monospace">✓</text>
+
+    <!-- Phase 04 LOI x=794 w=198 y=12 h=112 -->
+    <rect x="794" y="12" width="198" height="112" rx="7" fill="#fffbeb" stroke="#b45309" stroke-width="2"></rect>
+    <rect x="793" y="13" width="5" height="111" rx="2" fill="#b45309"></rect>
+    <text x="808" y="32" font-size="7.5" fill="#b45309" letter-spacing="1.5" font-family="&#39;DM Mono&#39;,monospace">PHASE 04</text>
+    <text x="808" y="50" font-size="12" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">LOI Price</text>
+    <text x="808" y="66" font-size="12" fill="#b45309" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">Submitted</text>
+    <text x="808" y="83" font-size="8.5" fill="#6b7280" font-family="&#39;DM Sans&#39;,sans-serif">Bid · credits · IC memo</text>
+    <text x="808" y="100" font-size="7.5" fill="#b45309" font-family="&#39;DM Mono&#39;,monospace">Fri · PM</text>
+
+    <!-- Timeline -->
+    <line x1="8" y1="158" x2="992" y2="158" stroke="#e5e7eb" stroke-width="1"></line>
+    <line x1="178" y1="155" x2="178" y2="161" stroke="#d1d5db" stroke-width="1"></line>
+    <line x1="446" y1="155" x2="446" y2="161" stroke="#d1d5db" stroke-width="1"></line>
+    <line x1="604" y1="155" x2="604" y2="161" stroke="#d1d5db" stroke-width="1"></line>
+    <line x1="893" y1="155" x2="893" y2="161" stroke="#b45309" stroke-width="1"></line>
+    <text x="178" y="173" text-anchor="middle" font-size="7.5" fill="#9ca3af" font-family="&#39;DM Mono&#39;,monospace">Mon – Tue · Thesis + Diligence</text>
+    <text x="446" y="173" text-anchor="middle" font-size="7.5" fill="#9ca3af" font-family="&#39;DM Mono&#39;,monospace">Wed – Thu · Pro Forma</text>
+    <text x="604" y="173" text-anchor="middle" font-size="7.5" fill="#9ca3af" font-family="&#39;DM Mono&#39;,monospace">Thu – Fri AM · Valuation</text>
+    <text x="893" y="173" text-anchor="middle" font-size="7.5" fill="#b45309" font-family="&#39;DM Mono&#39;,monospace">Fri PM · LOI</text>
+  </svg>
+  </div>
+</div>
+
+<!-- DETAIL DIAGRAM -->
+<div class="diagram-wrap">
+<!--
+LAYOUT (all y values pre-verified, no overlaps):
+
+PHASE 01 COMBINED  y=20 h=491 bottom=511
+  Header bar:       y=20  h=34  → content starts below y=54
+  ── THESIS section ──
+  Section label:    y=72   (18px gap from y=54)
+  Col headings:     y=90   (18px below 72)
+  Col body line 1:  y=105  (15px below 90)
+  Col body line 2:  y=119  (14px below 105)
+  Output bar:       y=133  h=54  bottom=187  (14px gap below 119)
+    Output title:   y=153  (inside bar, 20px from top)
+    Output body 1:  y=168  (15px)
+    Output body 2:  y=182  (14px below 168, bottom=182 < 187 ✓)
+  ── DIVIDER ──      y=203  (16px gap below 187)
+  Diligence label:  y=220  (17px below 203)
+  ── TRACKS ──       y=232  (12px below 220)
+    Track box:       y=232  h=265  bottom=497
+    Track header:    y=232  h=24   text-anchor baseline y=248
+    Title (Syne):    y=268  (20px below 248)
+    "Pre-supplied":  y=282  (14px, tracks B/C/D only)
+    ── Track A items (no pre-supplied label) ──
+    Item 1 line 1:   y=285  (17px below title y=268)
+    Item 1 line 2:   y=299  (14px)
+    Item 2:          y=313  (14px)
+    Item 3 line 1:   y=327
+    Item 3 line 2:   y=341
+    Item 4 line 1:   y=355
+    Item 4 line 2:   y=369
+    Item 5 line 1:   y=383
+    Item 5 line 2:   y=397
+    Item 6 line 1:   y=411
+    Item 6 line 2:   y=425
+    Item 7 line 1:   y=439
+    Item 7 line 2:   y=453  ← last text
+    Output pill:     y=471  h=22  bottom=493  (18px gap, inside 497 ✓)
+    ── Tracks B/C/D items (with pre-supplied label at y=282) ──
+    Item 1 line 1:   y=298  (16px below 282)
+    Item 1 line 2:   y=312
+    Item 2 line 1:   y=326
+    Item 2 line 2:   y=340
+    Item 3 line 1:   y=354
+    Item 3 line 2:   y=368
+    Item 4 line 1:   y=382
+    Item 4 line 2:   y=396  ← last text
+    Output pill:     y=414  h=22  bottom=436  (18px gap, inside 497 ✓)
+  Phase 01 bottom:  497+14=511  h=491 ✓
+
+CONNECTOR  y1=511  y2=529
+
+PHASE 02 PRO FORMA  y=531  h=140  bottom=671
+  Header:           y=531  h=34  bottom=565
+  Separator line:   y=565
+  Col headings:     y=585  (20px below 565)
+  Col body line 1:  y=600  (15px)
+  Col body line 2:  y=614  (14px)
+  Output bar:       y=630  h=26  bottom=656  (16px gap below 614)
+    Output text:    y=647  (inside bar: 630+17=647, bottom 647<656 ✓)
+  Phase 02 bottom:  656+15=671  h=140 ✓
+
+CONNECTOR  y1=671  y2=689
+
+PHASE 03 VALUATION  y=691  h=154  bottom=845
+  Header:           y=691  h=34  bottom=725
+  Separator line:   y=725
+  Col headings:     y=745  (20px)
+  Col body line 1:  y=760  (15px)
+  Col body line 2:  y=774  (14px)
+  Col body line 3:  y=788  (14px)
+  Output bar:       y=804  h=26  bottom=830  (16px gap below 788)
+    Output text:    y=821  (inside: 804+17=821 < 830 ✓)
+  Phase 03 bottom:  830+15=845  h=154 ✓
+
+GATE AREA  y1=845
+  Arrow:            y1=845  y2=863
+  Gate box:         y=865  h=52  bottom=917
+  Gate text 1:      y=888  (inside: 865+23=888)
+  Gate text 2:      y=905  (865+40=905, inside 917 ✓)
+  Branches line:    y=930
+  Branch labels:    y=946
+  Arrow:            y1=948  y2=966
+
+PHASE 04 LOI  y=968  h=230  bottom=1198
+  Header:           y=968  h=34  bottom=1002
+  Separator:        y=1002
+  Col headings:     y=1022  (20px)
+  Col body line 1:  y=1037  (15px)
+  Col body line 2:  y=1051  (14px)
+  Terminal bar:     y=1067  h=118  bottom=1185  (16px gap below 1051)
+    Terminal label: y=1090  (1067+23=1090)
+    Separator line: y=1100
+    Terminal line 1:y=1117  (17px below 1100)
+    Terminal line 2:y=1132  (15px)
+    Terminal line 3:y=1147  (15px)
+    Terminal line 4:y=1162  (15px)
+    Terminal line 5:y=1177  (15px, 1177 < 1185 ✓)
+  Phase 04 bottom:  1185+13=1198  h=230 ✓
+
+VIEWBOX HEIGHT: 1198+22 = 1220
+-->
+<svg class="flow-svg" viewBox="0 0 1100 1220" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <marker id="da" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto"><path d="M0,0 L0,7 L7,3.5z" fill="#9ca3af"></path></marker>
+  <marker id="dgo" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto"><path d="M0,0 L0,7 L7,3.5z" fill="#059669"></path></marker>
+  <marker id="dkill" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto"><path d="M0,0 L0,7 L7,3.5z" fill="#dc2626"></path></marker>
+</defs>
+
+<!-- ═══════════════════════════════════════════════
+     PHASE 01 · THESIS + DILIGENCE INTAKE
+     y=20  h=491  bottom=511
+     ═══════════════════════════════════════════════ -->
+<rect x="40" y="20" width="1020" height="491" rx="10" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.5"></rect>
+<rect x="39" y="26" width="6" height="485" rx="3" fill="#0284c7"></rect>
+<!-- Header bar y=20 h=34 -->
+<rect x="40" y="20" width="1020" height="34" rx="10" fill="#e0f2fe"></rect>
+<text x="60" y="42" font-size="9" fill="#0284c7" letter-spacing="2" font-family="&#39;DM Mono&#39;,monospace">PHASE 01</text>
+<text x="148" y="42" font-size="9" fill="#7dd3fc" letter-spacing="1" font-family="&#39;DM Mono&#39;,monospace">INVESTMENT THESIS · RETURN FRAMEWORK · DILIGENCE INTAKE</text>
+<text x="1048" y="42" font-size="9" fill="#9ca3af" text-anchor="end" font-family="&#39;DM Mono&#39;,monospace">Mon – Tue</text>
+
+<!-- THESIS section label y=72 -->
+<text x="60" y="72" font-size="9" fill="#0284c7" letter-spacing="1.5" font-family="&#39;DM Mono&#39;,monospace">THESIS &amp; FRAMEWORK</text>
+<!-- Col headings y=90 -->
+<text x="60" y="90" font-size="10.5" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">Business Plan</text>
+<text x="320" y="90" font-size="10.5" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">Hold Period &amp; Exit</text>
+<text x="580" y="90" font-size="10.5" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">Return Thresholds</text>
+<text x="840" y="90" font-size="10.5" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">Debt Assumptions</text>
+<!-- Col body line 1 y=105 -->
+<text x="60" y="105" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Core income · Leasing stabilization</text>
+<text x="320" y="105" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">10-year fixed · one full leasing cycle</text>
+<text x="580" y="105" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Unlevered IRR · Levered IRR · Equity EM</text>
+<text x="840" y="105" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Sizing: DSCR &amp; debt yield floors</text>
+<!-- Col body line 2 y=119 -->
+<text x="60" y="119" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Repositioning · Capital recovery</text>
+<text x="320" y="119" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Sale · refi · optionality; conservative</text>
+<text x="580" y="119" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Yield-on-cost · Min debt yield</text>
+<text x="840" y="119" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Estimated all-in rate · I/O · Yr 5 refi</text>
+
+<!-- Output bar y=133 h=54 bottom=187 -->
+<rect x="60" y="133" width="1000" height="54" rx="6" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1" stroke-dasharray="4,3"></rect>
+<text x="76" y="153" font-size="8.5" fill="#0284c7" letter-spacing="1.5" font-family="&#39;DM Mono&#39;,monospace">OUTPUT</text>
+<text x="76" y="168" font-size="10.5" fill="#0c4a6e" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">Return Hurdle Matrix + Feasibility Check</text>
+<text x="76" y="182" font-size="9" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Locks return thresholds · quick direct-cap sanity check · if deal fails obviously, stop — otherwise proceed to diligence</text>
+
+<!-- Divider y=203 -->
+<line x1="60" y1="203" x2="1048" y2="203" stroke="#bae6fd" stroke-width="1.5" stroke-dasharray="6,4"></line>
+<!-- Diligence section label y=220 -->
+<text x="60" y="220" font-size="9" fill="#374151" letter-spacing="1.5" font-family="&#39;DM Mono&#39;,monospace">DILIGENCE INTAKE &amp; NORMALIZATION</text>
+<text x="390" y="220" font-size="9" fill="#9ca3af" letter-spacing="1" font-family="&#39;DM Mono&#39;,monospace">ALL TRACKS CONCURRENT · PRE-SUPPLIED: MARKET COMPS · LEGAL · INSURANCE · TAX</text>
+<text x="1048" y="220" font-size="9" fill="#0284c7" text-anchor="end" font-family="&#39;DM Mono&#39;,monospace">Mon PM – Tue</text>
+
+<!-- ── TRACK A  x=56 w=238 y=232 h=265 bottom=497 ── -->
+<rect x="56" y="232" width="238" height="265" rx="7" fill="#ffffff" stroke="#059669" stroke-width="1"></rect>
+<rect x="56" y="232" width="238" height="24" rx="7" fill="#ecfdf5"></rect>
+<text x="70" y="248" font-size="8.5" fill="#059669" letter-spacing="1.5" font-family="&#39;DM Mono&#39;,monospace">TRACK A · FINANCIAL &amp; LEASING</text>
+<!-- Title y=268 -->
+<text x="70" y="268" font-size="10.5" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">NOI &amp; Lease Engine</text>
+<!-- Items — 14px line spacing after title gap of 17px -->
+<text x="70" y="285" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">· Verify RSF vs. leases &amp; marketing</text>
+<text x="70" y="299" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">· Recast financials; strip non-recurring</text>
+<text x="70" y="313" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">· Normalize expenses to market</text>
+<text x="70" y="327" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">· NOI bridge: Reported → Normalized</text>
+<text x="70" y="341" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">  → Underwritten Stabilized</text>
+<text x="70" y="355" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">· Abstract lease terms — contraction,</text>
+<text x="70" y="369" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">  expansion &amp; kick-out rights</text>
+<text x="70" y="383" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">· Score tenant credit — industry,</text>
+<text x="70" y="397" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">  concentration, expiry clustering</text>
+<text x="70" y="411" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">· Set renewal probabilities per tenant</text>
+<!-- Output pill y=471 h=22 bottom=493 (inside 497 ✓) -->
+<rect x="64" y="471" width="222" height="22" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1" stroke-dasharray="3,2"></rect>
+<text x="175" y="486" text-anchor="middle" font-size="9" fill="#059669" font-family="&#39;DM Mono&#39;,monospace">→ NOI + Lease Assumptions</text>
+
+<!-- ── TRACK B  x=308 w=238 y=232 h=265 bottom=497 ── -->
+<rect x="308" y="232" width="238" height="265" rx="7" fill="#ffffff" stroke="#d97706" stroke-width="1"></rect>
+<rect x="308" y="232" width="238" height="24" rx="7" fill="#fffbeb"></rect>
+<text x="322" y="248" font-size="8.5" fill="#d97706" letter-spacing="1.5" font-family="&#39;DM Mono&#39;,monospace">TRACK B · MARKET COMPS</text>
+<!-- Title y=268 -->
+<text x="322" y="268" font-size="10.5" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">Rents &amp; Exit Cap</text>
+<!-- Pre-supplied label y=282 -->
+<text x="322" y="282" font-size="8" fill="#d97706" font-family="&#39;DM Mono&#39;,monospace">Pre-supplied report</text>
+<!-- Items starting y=298 (16px gap after label) -->
+<text x="322" y="298" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">· Validate effective rents net of</text>
+<text x="322" y="312" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">  concessions; flag outliers</text>
+<text x="322" y="326" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">· Confirm competitive position —</text>
+<text x="322" y="340" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">  amenities, efficiency, ESG vs. peers</text>
+<text x="322" y="354" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">· Extract downtime benchmarks and</text>
+<text x="322" y="368" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">  TI/LC levels by suite size</text>
+<text x="322" y="382" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">· Calibrate exit cap from sales comps;</text>
+<text x="322" y="396" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">  adjust for rollover &amp; capex</text>
+<!-- Output pill y=414 h=22 bottom=436 (inside 497 ✓) -->
+<rect x="316" y="471" width="222" height="22" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1" stroke-dasharray="3,2"></rect>
+<text x="427" y="486" text-anchor="middle" font-size="9" fill="#d97706" font-family="&#39;DM Mono&#39;,monospace">→ Market Rent · Downtime · Exit Cap</text>
+
+<!-- ── TRACK C  x=560 w=238 y=232 h=265 bottom=497 ── -->
+<rect x="560" y="232" width="238" height="265" rx="7" fill="#ffffff" stroke="#dc2626" stroke-width="1"></rect>
+<rect x="560" y="232" width="238" height="24" rx="7" fill="#fef2f2"></rect>
+<text x="574" y="248" font-size="8.5" fill="#dc2626" letter-spacing="1.5" font-family="&#39;DM Mono&#39;,monospace">TRACK C · LEGAL &amp; PHYSICAL</text>
+<!-- Title y=268 -->
+<text x="574" y="268" font-size="10.5" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">Capex &amp; Encumbrances</text>
+<!-- Pre-supplied label y=282 -->
+<text x="574" y="282" font-size="8" fill="#dc2626" font-family="&#39;DM Mono&#39;,monospace">Pre-supplied legal report</text>
+<!-- Items starting y=298 -->
+<text x="574" y="298" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">· Review PCA — extract time-phased</text>
+<text x="574" y="312" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">  capex; flag deferred maintenance</text>
+<text x="574" y="326" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">· Set recurring reserve separate from</text>
+<text x="574" y="340" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">  discrete capex projects</text>
+<text x="574" y="354" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">· Intake legal report — title</text>
+<text x="574" y="368" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">  exceptions, air rights, easements</text>
+<text x="574" y="382" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">· Note Env. Phase I financing risk</text>
+<text x="574" y="396" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">  and any DOB / life safety flags</text>
+<!-- Output pill y=414 h=22 bottom=436 (inside 497 ✓) -->
+<rect x="568" y="471" width="222" height="22" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1" stroke-dasharray="3,2"></rect>
+<text x="679" y="486" text-anchor="middle" font-size="9" fill="#dc2626" font-family="&#39;DM Mono&#39;,monospace">→ Capital Plan + Encumbrances</text>
+
+<!-- ── TRACK D  x=812 w=228 y=232 h=265 bottom=497 ── -->
+<rect x="812" y="232" width="228" height="265" rx="7" fill="#ffffff" stroke="#2563eb" stroke-width="1"></rect>
+<rect x="812" y="232" width="228" height="24" rx="7" fill="#eff6ff"></rect>
+<text x="826" y="248" font-size="8.5" fill="#2563eb" letter-spacing="1.5" font-family="&#39;DM Mono&#39;,monospace">TRACK D · TAX &amp; INSURANCE</text>
+<!-- Title y=268 -->
+<text x="826" y="268" font-size="10.5" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">Operating Cost Base</text>
+<!-- Pre-supplied label y=282 -->
+<text x="826" y="282" font-size="8" fill="#2563eb" font-family="&#39;DM Mono&#39;,monospace">Pre-supplied assumptions</text>
+<!-- Items starting y=298 -->
+<text x="826" y="298" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">· Apply insurance report — reset to</text>
+<text x="826" y="312" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">  current premiums &amp; replacement cost</text>
+<text x="826" y="326" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">· Model RE tax — low / base / high</text>
+<text x="826" y="340" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">  reassessment at purchase price</text>
+<text x="826" y="354" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">· Map recovery timing per lease</text>
+<text x="826" y="368" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">  language — cash flow lag</text>
+<text x="826" y="382" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">· LL97 / ESG carbon cost; apply</text>
+<text x="826" y="396" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">  retrofit obligation timing</text>
+<!-- Output pill y=414 h=22 bottom=436 (inside 497 ✓) -->
+<rect x="820" y="471" width="212" height="22" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1" stroke-dasharray="3,2"></rect>
+<text x="926" y="486" text-anchor="middle" font-size="9" fill="#2563eb" font-family="&#39;DM Mono&#39;,monospace">→ Tax + Operating Cost Scenarios</text>
+
+<!-- ═══════════════════════════════════════════════
+     CONNECTOR  y1=511 → y2=529
+     ═══════════════════════════════════════════════ -->
+<line x1="550" y1="511" x2="550" y2="529" stroke="#c8cdd8" stroke-width="1.5" marker-end="url(#da)"></line>
+
+<!-- ═══════════════════════════════════════════════
+     PHASE 02 · PRO FORMA
+     y=531  h=140  bottom=671
+     ═══════════════════════════════════════════════ -->
+<rect x="40" y="531" width="1020" height="140" rx="10" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.5"></rect>
+<rect x="39" y="537" width="6" height="134" rx="3" fill="#7c3aed"></rect>
+<!-- Header bar y=531 h=34 -->
+<rect x="40" y="531" width="1020" height="34" rx="10" fill="#f3e8ff"></rect>
+<text x="60" y="553" font-size="9" fill="#7c3aed" letter-spacing="2" font-family="&#39;DM Mono&#39;,monospace">PHASE 02</text>
+<text x="148" y="553" font-size="9" fill="#c4b5fd" letter-spacing="1" font-family="&#39;DM Mono&#39;,monospace">INTEGRATED PRO FORMA CONSTRUCTION</text>
+<text x="1048" y="553" font-size="9" fill="#9ca3af" text-anchor="end" font-family="&#39;DM Mono&#39;,monospace">Wed – Thu</text>
+<!-- Separator line y=565 -->
+<line x1="60" y1="565" x2="1048" y2="565" stroke="#ddd6fe" stroke-width="1"></line>
+<!-- Col headings y=585 -->
+<text x="60" y="585" font-size="10.5" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">Lease Engine</text>
+<text x="310" y="585" font-size="10.5" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">Revenue &amp; Expenses</text>
+<text x="580" y="585" font-size="10.5" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">Capex + Debt Stack</text>
+<text x="840" y="585" font-size="10.5" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">Reversion</text>
+<!-- Col body line 1 y=600 -->
+<text x="60" y="600" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Tenant-by-tenant CFs; vacancy &amp;</text>
+<text x="310" y="600" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">GPR → vacancy → abatements → EGR</text>
+<text x="580" y="600" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">PCA capex + TI/LC + reserves time-phased</text>
+<text x="840" y="600" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Fwd Yr 11 NOI ÷ exit cap rate</text>
+<!-- Col body line 2 y=614 -->
+<text x="60" y="614" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">downtime by suite; TI/LC timed</text>
+<text x="310" y="614" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Category forecasts; base year; gross-ups</text>
+<text x="580" y="614" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">DSCR-sized loan; amortization; Yr 5 refi</text>
+<text x="840" y="614" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Conservative vs. entry; RE tax wired in</text>
+<!-- Output bar y=630 h=26 bottom=656 -->
+<rect x="60" y="630" width="1000" height="26" rx="6" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1" stroke-dasharray="4,3"></rect>
+<text x="76" y="647" font-size="8.5" fill="#7c3aed" letter-spacing="1" font-family="&#39;DM Mono&#39;,monospace">OUTPUT →</text>
+<text x="165" y="647" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">10-year levered &amp; unlevered cash flow model · monthly through stabilization · annual thereafter</text>
+
+<!-- ═══════════════════════════════════════════════
+     CONNECTOR  y1=671 → y2=689
+     ═══════════════════════════════════════════════ -->
+<line x1="550" y1="671" x2="550" y2="689" stroke="#c8cdd8" stroke-width="1.5" marker-end="url(#da)"></line>
+
+<!-- ═══════════════════════════════════════════════
+     PHASE 03 · VALUATION
+     y=691  h=154  bottom=845
+     ═══════════════════════════════════════════════ -->
+<rect x="40" y="691" width="1020" height="154" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"></rect>
+<rect x="39" y="697" width="6" height="148" rx="3" fill="#ea580c"></rect>
+<!-- Header bar y=691 h=34 -->
+<rect x="40" y="691" width="1020" height="34" rx="10" fill="#ffedd5"></rect>
+<text x="60" y="713" font-size="9" fill="#ea580c" letter-spacing="2" font-family="&#39;DM Mono&#39;,monospace">PHASE 03</text>
+<text x="148" y="713" font-size="9" fill="#fdba74" letter-spacing="1" font-family="&#39;DM Mono&#39;,monospace">VALUATION, SENSITIVITY &amp; RISK SYNTHESIS</text>
+<text x="1048" y="713" font-size="9" fill="#9ca3af" text-anchor="end" font-family="&#39;DM Mono&#39;,monospace">Thu – Fri AM</text>
+<!-- Separator line y=725 -->
+<line x1="60" y1="725" x2="1048" y2="725" stroke="#fed7aa" stroke-width="1"></line>
+<!-- Col headings y=745 -->
+<text x="60" y="745" font-size="10.5" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">Valuation Checks</text>
+<text x="390" y="745" font-size="10.5" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">Sensitivity Matrix</text>
+<text x="720" y="745" font-size="10.5" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">Downside &amp; Risk Register</text>
+<!-- Col body line 1 y=760 -->
+<text x="60" y="760" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Unlevered DCF → Max Bid price</text>
+<text x="390" y="760" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Exit cap ±50bps · Rent ±10%</text>
+<text x="720" y="760" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Extended vacancy · no rent growth</text>
+<!-- Col body line 2 y=774 -->
+<text x="60" y="774" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Direct cap · stabilized NOI ÷ cap rate</text>
+<text x="390" y="774" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Downtime +6–12mo · TI/LC +15%</text>
+<text x="720" y="774" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Tax reset · capex overrun scenario</text>
+<!-- Col body line 3 y=788 -->
+<text x="60" y="788" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Levered IRR confirmation at bid</text>
+<text x="390" y="788" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Tax reassessment · 0% rent growth</text>
+<text x="720" y="788" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Each risk quantified as IRR impact</text>
+<!-- Output bar y=804 h=26 bottom=830 -->
+<rect x="60" y="804" width="1000" height="26" rx="6" fill="#ffedd5" stroke="#fdba74" stroke-width="1" stroke-dasharray="4,3"></rect>
+<text x="76" y="821" font-size="8.5" fill="#ea580c" letter-spacing="1" font-family="&#39;DM Mono&#39;,monospace">OUTPUT →</text>
+<text x="165" y="821" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Max bid · walk-away price · risk-adjusted range · risk register translated to contract terms</text>
+
+<!-- ═══════════════════════════════════════════════
+     GATE
+     Arrow y1=845 y2=863
+     Box y=865 h=52 bottom=917
+     Branches y=930-946
+     Arrow y1=948 y2=966
+     ═══════════════════════════════════════════════ -->
+<line x1="550" y1="845" x2="550" y2="863" stroke="#dc2626" stroke-width="1.5" marker-end="url(#dkill)"></line>
+<rect x="200" y="865" width="700" height="52" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" style="clip-path:polygon(28px 0%,calc(100% - 28px) 0%,100% 50%,calc(100% - 28px) 100%,28px 100%,0% 50%)"></rect>
+<text x="550" y="888" text-anchor="middle" font-size="9" fill="#dc2626" letter-spacing="2" font-family="&#39;DM Mono&#39;,monospace">GATE · REPRICE / PROCEED</text>
+<text x="550" y="905" text-anchor="middle" font-size="10.5" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">Downside IRR below minimum acceptable return?</text>
+<!-- Branch dividers -->
+<line x1="200" y1="930" x2="900" y2="930" stroke="#e5e7eb" stroke-width="1"></line>
+<line x1="550" y1="917" x2="550" y2="946" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3,3"></line>
+<text x="320" y="946" text-anchor="middle" font-size="9" fill="#dc2626" font-family="&#39;DM Mono&#39;,monospace">✕  YES → Reprice or kill deal</text>
+<text x="780" y="946" text-anchor="middle" font-size="9" fill="#059669" font-family="&#39;DM Mono&#39;,monospace">✓  NO → Proceed to LOI</text>
+<line x1="550" y1="948" x2="550" y2="966" stroke="#059669" stroke-width="1.5" marker-end="url(#dgo)"></line>
+
+<!-- ═══════════════════════════════════════════════
+     PHASE 04 · LOI
+     y=968  h=230  bottom=1198
+     ═══════════════════════════════════════════════ -->
+<rect x="40" y="968" width="1020" height="230" rx="10" fill="#fffbeb" stroke="#b45309" stroke-width="2"></rect>
+<rect x="39" y="974" width="6" height="226" rx="3" fill="#b45309"></rect>
+<!-- Header bar y=968 h=34 -->
+<rect x="40" y="968" width="1020" height="34" rx="10" fill="#fef3c7"></rect>
+<text x="60" y="990" font-size="9" fill="#b45309" letter-spacing="2" font-family="&#39;DM Mono&#39;,monospace">PHASE 04</text>
+<text x="148" y="990" font-size="9" fill="#fcd34d" letter-spacing="1" font-family="&#39;DM Mono&#39;,monospace">LOI PRICE DERIVATION &amp; BID STRATEGY</text>
+<text x="1048" y="990" font-size="9" fill="#9ca3af" text-anchor="end" font-family="&#39;DM Mono&#39;,monospace">Fri · PM</text>
+<!-- Separator line y=1002 -->
+<line x1="60" y1="1002" x2="1048" y2="1002" stroke="#fde68a" stroke-width="1"></line>
+<!-- Col headings y=1022 -->
+<text x="60" y="1022" font-size="10.5" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">LOI Price Calculation</text>
+<text x="390" y="1022" font-size="10.5" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">Risk → Negotiation</text>
+<text x="720" y="1022" font-size="10.5" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">IC Memo</text>
+<!-- Col body line 1 y=1037 -->
+<text x="60" y="1037" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Max Bid less 3–7% negotiating buffer</text>
+<text x="390" y="1037" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Price reductions · seller credits</text>
+<text x="720" y="1037" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Business plan → assumptions → risks</text>
+<!-- Col body line 2 y=1051 -->
+<text x="60" y="1051" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Sized to process competitiveness</text>
+<text x="390" y="1051" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Escrows · reps &amp; warranties</text>
+<text x="720" y="1051" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">→ pricing → LOI rationale fully linked</text>
+<!-- Terminal bar y=1067 h=118 bottom=1185 -->
+<rect x="60" y="1067" width="1000" height="118" rx="8" fill="#fef3c7" stroke="#fbbf24" stroke-width="1.5"></rect>
+<text x="80" y="1090" font-size="9" fill="#b45309" letter-spacing="2" font-family="&#39;DM Mono&#39;,monospace">⬡  TERMINAL OUTPUT · LOI SUBMITTED</text>
+<line x1="80" y1="1100" x2="1042" y2="1100" stroke="#fde68a" stroke-width="1"></line>
+<text x="80" y="1117" font-size="10.5" fill="#111827" font-family="&#39;Syne&#39;,sans-serif" font-weight="700">Stated Purchase Price  ·  Earnest Money Terms  ·  Diligence Period  ·  Closing Conditions  ·  Seller Credits / Escrows</text>
+<text x="80" y="1132" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">IRR-constrained DCF price  ·  Key conditions &amp; representations  ·  Negotiating instruments identified</text>
+<text x="80" y="1147" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Diligence confirmations required for PSA  ·  Risk register translated to contract terms</text>
+<text x="80" y="1162" font-size="9.5" fill="#374151" font-family="&#39;DM Sans&#39;,sans-serif">Business plan type confirmed  ·  Levered &amp; unlevered IRR at stated price documented</text>
+<text x="80" y="1177" font-size="9" fill="#b45309" font-family="&#39;DM Mono&#39;,monospace">⟶  LOI PRICE = MAX BID LESS COMPETITIVE BUFFER · DERIVED FROM 10-YEAR IRR-CONSTRAINED DCF</text>
+</svg>
+</div>
+
+
+</body></html>
